@@ -55,7 +55,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 | --- | --- |
 | [**ShellQ**](https://github.com/jsonMartin/shellq) | AI commands, fixes and answers in zsh. It never runs what it suggests. |
 | [**Superherdr**](https://github.com/jsonMartin/superherdr) | My fork of [Herdr](https://github.com/herdrdev/herdr) with workspace Focus and Snooze. |
-| [**VueFi**](https://vuefi.com) | Market research and portfolio tracking. Early access. |
+| [**VueFi**](https://vuefi.com) | A bird's-eye view of your finances that makes investing and rebalancing easy. Waitlist. |
 
 <!-- BEGIN ALSO BUILT CARDS -->
 <p>
