@@ -1,111 +1,61 @@
-<p>
-<picture>
-  <source media="(max-width: 520px)" srcset="./profile/visual/portfolio/hero-mobile.svg">
-  <img src="./profile/visual/portfolio/hero.svg" alt="Jason Martin — Building what I wish I could just install.">
-</picture>
+**Jason Martin.** I build systems, software, and AI that do more of the thinking for you.
+
+<p align="center">
+  <a href="https://getpaper.sh/mac/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=papermac&amp;utm_content=banner"><picture>
+    <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/papermac-banner-dark-mobile.png">
+    <source media="(max-width: 520px)" srcset="./assets/papermac-banner-light-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/papermac-banner-dark.png">
+    <img src="./assets/papermac-banner-light.png" width="100%" alt="PaperMac. Windows that place themselves. A scrolling window manager for macOS 27 or newer.">
+  </picture></a>
 </p>
 
-**I build systems, software, and AI that do more of the thinking for you.**
-
-Fewer clicks. Less noise. Tools that think ahead.
-
-<p>
-  <a href="mailto:contact@jasonmart.in"><img src="./profile/visual/button-contact.svg" height="40" alt="Get in touch"></a>
+<p align="center">
+  <a href="https://getpaper.sh/mac/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=papermac&amp;utm_content=button"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-papermac-dark.png"><img src="./assets/btn-papermac-light.png" height="40" alt="Get PaperMac"></picture></a>&nbsp;
+  <a href="https://github.com/getpapersh/paperland"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-paperland-dark.png"><img src="./assets/btn-paperland-light.png" height="40" alt="PaperLand for Linux"></picture></a>
 </p>
 
-<a name="current-work"></a>
-<h2><img src="./profile/visual/portfolio/current.svg" alt="Current work"></h2>
-
-*Software that makes the next thing easier.*
-
-<a name="paper"></a>
-
-### [getpaper.sh](https://getpaper.sh)
-
-Scrolling windows on macOS. A workspace minimap for Hyprland.
-
-<p>
-<a href="https://getpaper.sh/#install"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/media/paper/papermac-preview.png"><img src="./profile/media/paper/papermac-preview.gif" width="49%" alt="PaperMac for macOS 27+: animated scrolling-desktop illustration from getpaper.sh. Install the alpha."></picture></a>
-<a href="https://github.com/getpapersh/paperland"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/media/paper/paperland-preview.png"><img src="./profile/media/paper/paperland-preview.gif" width="49%" alt="Paperland for Omarchy 4 and Hyprland 0.56+: animated workspace illustration from getpaper.sh. Open the public repository."></picture></a>
+<p align="center">
+  <a href="https://getpaper.sh/mac/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=papermac&amp;utm_content=promo"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/papermac-promo-poster.jpg">
+    <img src="./assets/papermac-promo.webp" width="100%" alt="PaperMac in use: Quick Jump and Search, windows scrolling side by side, the Minimap, the menu bar controls and zooming out to the infinite canvas.">
+  </picture></a>
 </p>
+
+PaperMac puts your windows on one scrolling Strip. Scroll through them, zoom out to see everything, or jump to any window by typing.
+
+The free edition has no time limit. Pro is a one-time purchase, with a 14-day refund.
 
 ```sh
-curl -fsSL https://getpaper.sh/install | sh
+brew tap getpapersh/tap
+brew install --cask papermac
 ```
 
-[Install guide →](https://getpaper.sh/#install) · [Paperland source →](https://github.com/getpapersh/paperland)
+Or [download the app](https://getpaper.sh/mac/?utm_source=github&utm_medium=profile_readme&utm_campaign=papermac&utm_content=install#install). Public beta, for macOS 27 or newer.
 
-<details>
-<summary>Requirements and uninstall</summary>
-
-The installer detects your system: **macOS 27+** installs PaperMac; **Omarchy 4 with Hyprland 0.56+** installs Paperland. Both are alpha releases.
-
-[Read the installer](https://getpaper.sh/install) before running it. A direct Mac download and [uninstall instructions](https://getpaper.sh/#uninstall) are on the site.
-
-</details>
-
-<a name="shellq"></a>
-<h3><img src="./profile/visual/portfolio/shellq.svg" alt="ShellQ · Public beta"></h3>
-
-**AI commands, fixes, and answers without leaving zsh.**
-
-Press **Ctrl+O** to turn plain English into commands, diagnose a failed command with terminal context, or ask a question. Results stay in your prompt for review—**ShellQ never runs suggested commands**.
-
-<a href="https://github.com/jsonMartin/shellq"><img src="https://raw.githubusercontent.com/jsonMartin/shellq/main/docs/media/shellq-demo.gif" width="100%" alt="Live ShellQ terminal demonstration of Command, Fix, and Ask modes in zsh."></a>
-
-macOS:
-
-```sh
-brew install jsonmartin/shellq/shellq
-```
-
-Linux: [install script and prerequisites](https://github.com/jsonMartin/shellq#quick-start).
+### For Linux
 
 <p>
-<a href="https://github.com/jsonMartin/shellq#quick-start"><img src="./profile/visual/button-install.svg" height="36" alt="Install ShellQ"></a>
-<a href="https://github.com/jsonMartin/shellq"><img src="./profile/visual/button-source.svg" height="36" alt="ShellQ source"></a>
+  <a href="https://github.com/getpapersh/paperland"><picture>
+    <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/paperland-card-dark-mobile.png">
+    <source media="(max-width: 520px)" srcset="./assets/paperland-card-light-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/paperland-card-dark.png">
+    <img src="./assets/paperland-card-light.png" width="100%" alt="PaperLand, the free, open-source version of Paper for Linux. Hyprland 0.56 or newer on Omarchy 4. Alpha.">
+  </picture></a>
 </p>
 
-<a name="superherdr"></a>
-<h3><img src="./profile/visual/portfolio/superherdr.svg" alt="Superherdr · Open source"></h3>
+A minimap, an overview and a window switcher for Hyprland’s scrolling layout. [View PaperLand on GitHub](https://github.com/getpapersh/paperland).
 
-**Focus and Snooze for Herdr workspaces.**
+### Follow along
 
-My fork of [Herdr](https://github.com/herdrdev/herdr) adds workspace Focus, shared Snooze, and a Top-level Agents view. Snoozing a project hides it until later without stopping its terminals. The terminal runtime and agent detection come from Herdr.
+Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 
-macOS Apple Silicon:
+## More projects
 
-```sh
-brew install jsonmartin/tap/superherdr
-```
-
-<p>
-<a href="https://github.com/jsonMartin/superherdr/releases/latest"><img src="./profile/visual/button-install.svg" height="36" alt="Install Superherdr"></a>
-<a href="https://github.com/jsonMartin/superherdr"><img src="./profile/visual/button-source.svg" height="36" alt="Superherdr source"></a>
-</p>
-
-<details>
-<summary>Linux and existing Herdr installations</summary>
-
-Linux x86-64 binaries and instructions are on the [release page](https://github.com/jsonMartin/superherdr/releases/latest).
-
-Superherdr installs as `herdr` and shares its configuration and sessions. Run `brew unlink herdr` first if the original Homebrew formula is linked; this keeps the original installation. Read the release notes before switching an active session.
-
-</details>
-
-<a name="vuefi"></a>
-<h3><img src="./profile/visual/portfolio/vuefi.svg" alt="VueFi · Early access"></h3>
-
-**Market research and portfolio tracking.**
-
-VueFi Insights compares asset-class scores from four AI models across one-month, three-month, and one-year horizons. Panorama, the portfolio-tracking app, is currently on a waitlist.
-
-<a href="https://vuefi.com"><img src="./profile/media/vuefi-homepage.png" width="100%" alt="VueFi homepage, captured October 2, 2026. Insights is in early access; Panorama has a waitlist."></a>
-
-<p><a href="https://vuefi.com"><img src="./profile/visual/button-vuefi.svg" height="36" alt="Explore VueFi"></a></p>
-
-<a name="also-built"></a>
-<h2><img src="./profile/visual/portfolio/built.svg" alt="Also Built"></h2>
+| Project | What it does |
+| --- | --- |
+| [**ShellQ**](https://github.com/jsonMartin/shellq) | AI commands, fixes and answers in zsh. It never runs what it suggests. |
+| [**Superherdr**](https://github.com/jsonMartin/superherdr) | My fork of [Herdr](https://github.com/herdrdev/herdr) with workspace Focus and Snooze. |
+| [**VueFi**](https://vuefi.com) | A bird's-eye view of your finances that makes investing and rebalancing easy. Waitlist. |
 
 <!-- BEGIN ALSO BUILT CARDS -->
 <p>
@@ -116,8 +66,8 @@ VueFi Insights compares asset-class scores from four AI models across one-month,
 [Install Readwise Mirror ↗](https://obsidian.md/plugins?id=readwise-mirror) · [AstroNot setup ↗](https://github.com/jsonMartin/AstroNot#-installation)
 <!-- END ALSO BUILT CARDS -->
 
-<a id="open-source-contributions"></a>
-<h2><img src="./profile/visual/portfolio/contributions.svg" alt="Open-source contributions"></h2>
+<details>
+<summary><strong>Open-source contributions</strong></summary>
 
 <!-- BEGIN CONTRIBUTION CARDS -->
 <p>
@@ -190,6 +140,8 @@ VueFi Insights compares asset-class scores from four AI models across one-month,
 
 </details>
 
+</details>
+
 <details>
 <summary><strong>Under the hood · GitHub activity</strong></summary>
 
@@ -200,4 +152,4 @@ VueFi Insights compares asset-class scores from four AI models across one-month,
 
 ---
 
-[Email](mailto:contact@jasonmart.in)
+Email: [contact@jasonmart.in](mailto:contact@jasonmart.in)
