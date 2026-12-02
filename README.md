@@ -1,7 +1,7 @@
 **Jason Martin.** I build systems, software, and AI that do more of the thinking for you.
 
 <p align="center">
-  <a href="https://getpaper.sh/mac/?utm_source=github&utm_medium=profile_readme&utm_campaign=papermac&utm_content=banner"><picture>
+  <a href="https://getpaper.sh/mac/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=papermac&amp;utm_content=banner"><picture>
     <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/papermac-banner-dark-mobile.png">
     <source media="(max-width: 520px)" srcset="./assets/papermac-banner-light-mobile.png">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/papermac-banner-dark.png">
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://getpaper.sh/mac/?utm_source=github&utm_medium=profile_readme&utm_campaign=papermac&utm_content=button"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-papermac-dark.png"><img src="./assets/btn-papermac-light.png" height="40" alt="Get PaperMac"></picture></a>&nbsp;
+  <a href="https://getpaper.sh/mac/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=papermac&amp;utm_content=button"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-papermac-dark.png"><img src="./assets/btn-papermac-light.png" height="40" alt="Get PaperMac"></picture></a>&nbsp;
   <a href="https://github.com/getpapersh/paperland"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-paperland-dark.png"><img src="./assets/btn-paperland-light.png" height="40" alt="PaperLand for Linux"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://getpaper.sh/mac/?utm_source=github&utm_medium=profile_readme&utm_campaign=papermac&utm_content=promo"><picture>
+  <a href="https://getpaper.sh/mac/?utm_source=github&amp;utm_medium=profile_readme&amp;utm_campaign=papermac&amp;utm_content=promo"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/papermac-promo-poster.jpg">
     <img src="./assets/papermac-promo.webp" width="100%" alt="PaperMac in use: Quick Jump and Search, windows scrolling side by side, the Minimap, the menu bar controls and zooming out to the infinite canvas.">
   </picture></a>
@@ -83,7 +83,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 <a href="https://github.com/VSCodeVim/Vim" title="VSCodeVim/Vim · stars checked 2026-12-02">
 <picture>
   <source media="(max-width: 520px)" srcset="./profile/contributions/compact/vscodevim-mobile.svg">
-  <img src="./profile/contributions/compact/vscodevim.svg" alt="VSCodeVim — Vim's modal editing and keyboard navigation, inside VS Code. ↳ Added jump-to-anywhere navigation to easymotion.">
+  <img src="./profile/contributions/compact/vscodevim.svg" alt="VSCodeVim — Vim&apos;s modal editing and keyboard navigation, inside VS Code. ↳ Added jump-to-anywhere navigation to easymotion.">
 </picture>
 </a>
 </p>
