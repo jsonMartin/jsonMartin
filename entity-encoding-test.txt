@@ -1,0 +1,1 @@
+amp:&amp; apos:&apos; nbsp:&nbsp; doubled:&amp;amp;
