@@ -71,7 +71,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 
 <!-- BEGIN CONTRIBUTION CARDS -->
 <p>
-<a href="https://github.com/steipete/CodexBar" title="steipete/CodexBar · stars checked 2026-12-02">
+<a href="https://github.com/steipete/CodexBar" title="steipete/CodexBar · stars checked 2026-12-03">
 <picture>
   <source media="(max-width: 520px)" srcset="./profile/contributions/compact/codexbar-mobile.svg">
   <img src="./profile/contributions/compact/codexbar.svg" alt="CodexBar — Track Codex and Claude Code usage without leaving your desktop. ↳ Preserved dotfiles-managed config links and fixed Linux/Omarchy quota reporting.">
@@ -80,7 +80,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 </p>
 
 <p>
-<a href="https://github.com/VSCodeVim/Vim" title="VSCodeVim/Vim · stars checked 2026-12-02">
+<a href="https://github.com/VSCodeVim/Vim" title="VSCodeVim/Vim · stars checked 2026-12-03">
 <picture>
   <source media="(max-width: 520px)" srcset="./profile/contributions/compact/vscodevim-mobile.svg">
   <img src="./profile/contributions/compact/vscodevim.svg" alt="VSCodeVim — Vim&apos;s modal editing and keyboard navigation, inside VS Code. ↳ Added jump-to-anywhere navigation to easymotion.">
@@ -89,7 +89,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 </p>
 
 <p>
-<a href="https://github.com/raycast/extensions" title="raycast/extensions · stars checked 2026-12-02">
+<a href="https://github.com/raycast/extensions" title="raycast/extensions · stars checked 2026-12-03">
 <picture>
   <source media="(max-width: 520px)" srcset="./profile/contributions/compact/raycast-mobile.svg">
   <img src="./profile/contributions/compact/raycast.svg" alt="Raycast Extensions — Bring apps, commands, and everyday workflows into Raycast. ↳ Added Safari new-window and private-window commands.">
@@ -98,7 +98,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 </p>
 
 <p>
-<a href="https://github.com/themesberg/flowbite-svelte" title="themesberg/flowbite-svelte · stars checked 2026-12-02">
+<a href="https://github.com/themesberg/flowbite-svelte" title="themesberg/flowbite-svelte · stars checked 2026-12-03">
 <picture>
   <source media="(max-width: 520px)" srcset="./profile/contributions/compact/flowbite-mobile.svg">
   <img src="./profile/contributions/compact/flowbite.svg" alt="Flowbite Svelte — Ready-to-use Svelte components built on Flowbite and Tailwind CSS. ↳ Fixed carousel swipes and added the disableSwipe option.">
@@ -107,7 +107,7 @@ Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
 </p>
 
 <p>
-<a href="https://github.com/matte1782/edgevec" title="matte1782/edgevec · stars checked 2026-12-02">
+<a href="https://github.com/matte1782/edgevec" title="matte1782/edgevec · stars checked 2026-12-03">
 <picture>
   <source media="(max-width: 520px)" srcset="./profile/contributions/compact/edgevec-mobile.svg">
   <img src="./profile/contributions/compact/edgevec.svg" alt="Edgevec — Fast vector search for browsers, Node.js, and edge applications. ↳ Contributed WASM SIMD128 Hamming distance and binary vector storage.">
