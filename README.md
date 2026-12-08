@@ -47,7 +47,7 @@ A minimap, an overview and a window switcher for Hyprland’s scrolling layout. 
 
 ### BusyMon
 
-<a href="https://github.com/jsonMartin/busymon"><img src="https://raw.githubusercontent.com/jsonMartin/busymon/main/docs/media/feature-live.png" width="100%" alt="BusyMon on a BUSY Bar: CPU, GPU, and RAM tiles, each with a reading and a graph"></a>
+<a href="https://github.com/jsonMartin/busymon"><img src="https://raw.githubusercontent.com/jsonMartin/busymon/main/docs/media/tour.gif" width="100%" alt="A short tour of BusyMon on a BUSY Bar: CPU, GPU and RAM tiles, colors that follow utilization, five layouts and automatic rotation"></a>
 
 A system monitor that sits on the desk instead of the screen. A small Rust companion samples my Mac once a second, and a [BUSY Bar](https://busy.app/) shows CPU, GPU, memory, power, temps, fans, and network over USB... eleven widgets, nine pages, and your own layout. Free and open source (GPL-3.0). Tested on Apple Silicon Macs - Linux, Windows, and a menu bar app are next.
 
