@@ -45,6 +45,14 @@ Or [download the app](https://getpaper.sh/mac/?utm_source=github&utm_medium=prof
 
 A minimap, an overview and a window switcher for Hyprland’s scrolling layout. [View PaperLand on GitHub](https://github.com/getpapersh/paperland).
 
+### BusyMon
+
+<a href="https://github.com/jsonMartin/busymon"><img src="https://raw.githubusercontent.com/jsonMartin/busymon/main/docs/media/feature-live.png" width="100%" alt="BusyMon on a BUSY Bar: CPU, GPU, and RAM tiles, each with a reading and a graph"></a>
+
+A system monitor that sits on the desk instead of the screen. A small Rust companion samples my Mac once a second, and a [BUSY Bar](https://busy.app/) shows CPU, GPU, memory, power, temps, fans, and network over USB... eleven widgets, nine pages, and your own layout. Free and open source (GPL-3.0). Tested on Apple Silicon Macs - Linux, Windows, and a menu bar app are next.
+
+[View BusyMon on GitHub](https://github.com/jsonMartin/busymon)
+
 ### Follow along
 
 Progress and releases at [@softwareIsDead](https://x.com/softwareIsDead) on X.
