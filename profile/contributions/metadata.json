@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "repositories": {
     "steipete/CodexBar": {
-      "stars": 23630,
+      "stars": 23652,
       "language": "Swift"
     },
     "VSCodeVim/Vim": {
@@ -10,7 +10,7 @@
       "language": "TypeScript"
     },
     "raycast/extensions": {
-      "stars": 7877,
+      "stars": 7882,
       "language": "TypeScript"
     },
     "themesberg/flowbite-svelte": {
