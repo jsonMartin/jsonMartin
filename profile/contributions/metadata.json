@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "repositories": {
     "steipete/CodexBar": {
-      "stars": 23924,
+      "stars": 23940,
       "language": "Swift"
     },
     "VSCodeVim/Vim": {
